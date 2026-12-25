@@ -1,0 +1,32 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KUCHIPUDI-RAVI-TEJA", email = "tejakuchipudi1972@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.1",
+    "ipykernel>=7.4.0",
+    "langchain>=1.7.1",
+    "langchain-community>=0.4.2",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.11",
+    "langchain-text-splitters>=1.2.0",
+    "pandas>=3.1.2",
+    "pymupdf>=2.3",
+    "pypdf>=7.4.2",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "tiktoken>=0.14.0",
+]
+
+[project.scripts]
+rag = "rag:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
