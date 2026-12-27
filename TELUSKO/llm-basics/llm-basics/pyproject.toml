@@ -1,0 +1,20 @@
+[project]
+name = "llm-basics"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KUCHIPUDI-RAVI-TEJA", email = "tejakuchipudi1972@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+llm-basics = "llm_basics:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
