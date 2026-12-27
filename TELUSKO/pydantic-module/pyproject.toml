@@ -1,0 +1,22 @@
+[project]
+name = "pydantic-module"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KUCHIPUDI-RAVI-TEJA", email = "tejakuchipudi1972@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "email-validator>=2.4.0",
+    "phonenumbers>=9.0.46",
+    "pydantic>=2.14.4",
+    "pydantic-extra-types>=2.11.1",
+]
+
+[project.scripts]
+pydantic-module = "pydantic_module:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
