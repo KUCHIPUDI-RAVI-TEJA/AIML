@@ -1,0 +1,3 @@
+{"timestamp": "2026-12-28T09:15:00Z", "event": "login", "user_id": 1}
+{"timestamp": "2026-12-28T09:42:30Z", "event": "file_upload", "user_id": 2}
+{"timestamp": "2026-12-28T10:05:12Z", "event": "logout", "user_id": 1}

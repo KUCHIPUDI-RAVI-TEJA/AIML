@@ -12,11 +12,14 @@ dependencies = [
     "docx2txt>=0.10",
     "faiss-cpu>=1.16.1",
     "ipykernel>=7.4.0",
+    "jq>=1.13.0",
     "langchain>=1.7.1",
     "langchain-community>=0.4.2",
     "langchain-groq>=1.2.1",
     "langchain-openai>=1.8.11",
     "langchain-text-splitters>=1.2.0",
+    "msoffcrypto-tool>=6.1.2",
+    "openpyxl>=3.1.5",
     "pandas>=3.1.2",
     "pdfminer>=20191125",
     "pymupdf>=2.3",
@@ -26,6 +29,7 @@ dependencies = [
     "sentence-transformers>=6.3.0",
     "tiktoken>=0.14.0",
     "unstructured[docx]>=0.27.40",
+    "xlrd>=2.0.2",
 ]
 
 [project.scripts]
